@@ -52,12 +52,18 @@ class Zombie:
         self.image.clip_draw(self.frame * frame_width, 0, frame_width, frame_height, self.x, self.y, frame_width//2, frame_height//2)
 
 class big_Ball:
-
+    def __init__(self):
+        self.x, self.y = random.randint(20,780), 599
+        self.image = load_image('ball41x41.png')
+        self.speed = random.randint(5,20)
     pass
 
 
 class small_Ball:
-
+    def __init__(self):
+        self.x, self.y = random.randint(20,780), 599
+        self.image = load_image('ball21x21.png')
+        self.speed = random.randint(5,20)
     pass
 
 
