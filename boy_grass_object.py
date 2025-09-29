@@ -51,6 +51,8 @@ class Zombie:
         frame_height = self.image.h
         self.image.clip_draw(self.frame * frame_width, 0, frame_width, frame_height, self.x, self.y, frame_width//2, frame_height//2)
 
+class Ball:
+    pass
 
 def reset_world():
     global running
@@ -65,6 +67,8 @@ def reset_world():
     world += team
     zombie = Zombie()
     world.append(zombie)
+    balls = [Ball() for _ in range(20)]
+    world += balls
 
 #게임 로직
 def update_world():
